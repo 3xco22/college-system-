@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>تحميل أيقونات إدارة الكلية</title>
+  <style>
+    body { font-family: sans-serif; background: #0f172a; color: #fff; text-align: center; padding: 24px; }
+    .card { background: #1e293b; border-radius: 16px; padding: 20px; margin: 16px auto; max-width: 340px; }
+    img { border-radius: 20px; border: 1px solid #334155; display: block; margin: 0 auto 12px; }
+    a { display: inline-block; background: #2563eb; color: #fff; text-decoration: none; padding: 12px 20px; border-radius: 10px; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h2>أيقونات تطبيق إدارة الكلية</h2>
+  <div class="card">
+    <img id="img192" width="128" height="128" alt="icon-192">
+    <a id="dl192" download="icon-192.png">تحميل icon-192.png</a>
+  </div>
+  <div class="card">
+    <img id="img512" width="160" height="160" alt="icon-512">
+    <a id="dl512" download="icon-512.png">تحميل icon-512.png</a>
+  </div>
+  <script>
+    function buildIcon(size, imgId, linkId) {
+      const canvas = document.createElement('canvas');
+      canvas.width = size;
+      canvas.height = size;
+      const ctx = canvas.getContext('2d');
+      ctx.scale(size / 512, size / 512);
+      ctx.fillStyle = '#1e3a8a';
+      ctx.fillRect(0, 0, 512, 512);
+      ctx.save();
+      ctx.translate(256, 256);
+      ctx.scale(0.84, 0.84);
+      ctx.translate(-256, -256);
+      ctx.fillStyle = '#ffffff';
+      ctx.fill(new Path2D('M256 112L64 208l192 96 192-96-192-96z'));
+      ctx.fillStyle = '#93c5fd';
+      ctx.fill(new Path2D('M128 264v96c0 35 57 64 128 64s128-29 128-64v-96l-128 64-128-64z'));
+      ctx.restore();
+      document.getElementById(imgId).src = canvas.toDataURL('image/png');
+      canvas.toBlob((blob) => {
+        document.getElementById(linkId).href = URL.createObjectURL(blob);
+      }, 'image/png');
+    }
+    buildIcon(192, 'img192', 'dl192');
+    buildIcon(512, 'img512', 'dl512');
+  </script>
+</body>
+</html>
