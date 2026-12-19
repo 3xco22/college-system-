@@ -1,0 +1,21 @@
+{
+  "name": "إدارة الكلية",
+  "short_name": "إدارة الكلية",
+  "description": "منظومة إلكترونية متكاملة لإدارة شؤون الطلاب والموظفين وهيئة التدريس",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "dir": "rtl",
+  "lang": "ar",
+  "background_color": "#0f172a",
+  "theme_color": "#1e3a8a",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%231e3a8a'/%3E%3Cpath d='M256 112L64 208l192 96 192-96-192-96z' fill='%23ffffff'/%3E%3Cpath d='M128 264v96c0 35 57 64 128 64s128-29 128-64v-96l-128 64-128-64z' fill='%2393c5fd'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
